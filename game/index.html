@@ -1,0 +1,28 @@
+---
+layout: null
+title: "Euchre"
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Euchre | Full Page Game</title>
+  <meta name="description" content="Play Euchre on a full page against the computer.">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/game.css' | relative_url }}">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: #0b2821; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    .eu { min-height: 100vh; min-height: 100dvh; border-radius: 0; display: flex; flex-direction: column; }
+    .eu-table { flex: 1; }
+  </style>
+</head>
+<body>
+{% include game.html %}
+<script src="{{ '/assets/js/euchre-engine.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/euchre-ui.js' | relative_url }}"></script>
+</body>
+</html>

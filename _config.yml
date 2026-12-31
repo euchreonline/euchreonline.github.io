@@ -1,0 +1,32 @@
+# ---------- Website settings ----------
+title: "Euchre Online"
+description: "Play Euchre online free against the computer, and learn the rules, trump order and strategy."
+url: "https://euchreonline.github.io"
+baseurl: ""
+
+# Write your email between the quotes to show it on the Contact and Privacy pages.
+contact_email: ""
+
+# ---------- Leave everything below as it is ----------
+github_repo: "https://github.com/euchreonline/euchreonline.github.io"
+lang: en
+timezone: Asia/Karachi
+future: true
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+collections:
+  new_pages:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope: { path: "", type: "new_pages" }
+    values: { layout: "page" }
+  - scope: { path: "", type: "posts" }
+    values: { layout: "post" }
+  - scope: { path: "", type: "pages" }
+    values: { layout: "page" }
+exclude:
+  - README.md

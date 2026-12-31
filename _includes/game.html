@@ -1,0 +1,46 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-S" viewBox="0 0 32 32"><path d="M16 2C12 9 3 13 3 20a6.5 6.5 0 0 0 11 4.6C13.700 27 12.500 28.800 10.500 30h11c-2-1.200-3.200-3-3.500-5.400A6.500 6.500 0 0 0 29 20C29 13 20 9 16 2z"/></symbol>
+  <symbol id="s-H" viewBox="0 0 32 32"><path d="M16 29C10 23.500 3 18 3 11a7 7 0 0 1 13-3.600A7 7 0 0 1 29 11c0 7-7 12.500-13 18z"/></symbol>
+  <symbol id="s-C" viewBox="0 0 32 32"><path d="M16 2.500a6.500 6.500 0 0 0-5.300 10.300A6.500 6.500 0 1 0 14.300 23.300C14 26.500 12.700 28.700 10.500 30h11c-2.200-1.300-3.500-3.500-3.800-6.700a6.500 6.500 0 1 0 3.600-10.500A6.500 6.500 0 0 0 16 2.500z"/></symbol>
+  <symbol id="s-D" viewBox="0 0 32 32"><path d="M16 2l11 14-11 14L5 16z"/></symbol>
+  <symbol id="s-crown" viewBox="0 0 32 20"><path d="M2 4l7 6 7-9 7 9 7-6-3 15H5z"/></symbol>
+</svg>
+<div class="eu" id="euchre" aria-label="Euchre game">
+  <div class="eu-bar">
+    <div class="eu-score">
+      <span class="team us">You &amp; Walt <strong id="euUs">0</strong></span>
+      <span class="team them">Nora &amp; June <strong id="euThem">0</strong></span>
+    </div>
+    <div class="eu-info" id="euInfo"></div>
+    <div class="eu-tools">
+      <button type="button" id="euHint">Hint</button>
+      <button type="button" id="euOptions">Options</button>
+      <button type="button" id="euFull">Fullscreen</button>
+      <button type="button" id="euNew">New game</button>
+    </div>
+  </div>
+  <div class="eu-table" id="euTable">
+    <div class="seat north" id="seat2"></div>
+    <div class="seat west" id="seat1"></div>
+    <div class="felt" id="euFelt"></div>
+    <div class="seat east" id="seat3"></div>
+    <div class="eu-ask">
+      <p id="euPrompt" role="status" aria-live="polite">Loading the game…</p>
+      <div class="eu-actions" id="euActions"></div>
+    </div>
+    <div class="seat south" id="seat0"></div>
+    <div class="eu-hand" id="euHand" aria-label="Your cards"></div>
+  </div>
+  <dialog class="eu-dialog" id="euDialog" aria-labelledby="euDialogTitle">
+    <h2 id="euDialogTitle">Options</h2>
+    <label class="row"><span>Stick the dealer<small>The dealer must name trump if everyone passes twice. Starts with the next hand.</small></span><input type="checkbox" id="optStick"></label>
+    <label class="row"><span>Opponents</span><select id="optLevel"><option value="easy">Easy</option><option value="normal">Normal</option></select></label>
+    <label class="row"><span>Speed</span><select id="optSpeed"><option value="slow">Slow</option><option value="normal">Normal</option><option value="fast">Fast</option></select></label>
+    <label class="row"><span>Four-color cards<small>Clubs turn green and diamonds turn blue.</small></span><input type="checkbox" id="optColors"></label>
+    <label class="row"><span>Sound</span><input type="checkbox" id="optSound"></label>
+    <h3>Your statistics</h3>
+    <dl id="euStats"></dl>
+    <div class="dialog-foot"><button type="button" id="euReset">Clear statistics</button><button type="button" class="primary" id="euClose">Done</button></div>
+  </dialog>
+  <noscript><p>Please turn on JavaScript in your browser to play Euchre.</p></noscript>
+</div>
