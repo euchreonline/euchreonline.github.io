@@ -26,9 +26,9 @@ layout: default
   <p class="play-cta"><a class="btn btn-primary" href="{{ '/' | relative_url }}">Play Euchre online</a></p>
   {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}
   {% if others.size > 0 %}
-  <section class="plain" aria-labelledby="more-title">
+  <section class="block" aria-labelledby="more-title">
     <h2 id="more-title">More articles</h2>
-    <div class="post-list">{% for post in others limit: 3 %}{% include post-card.html %}{% endfor %}</div>
+    <div class="post-list">{% for post in others limit: 2 %}{% include post-card.html %}{% endfor %}</div>
   </section>
   {% endif %}
 </main>

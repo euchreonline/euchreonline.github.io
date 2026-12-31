@@ -1,99 +1,103 @@
 ---
-title: "Euchre Rules: How to Play, Step by Step"
-seo_title: "Euchre Rules for Beginners | Dealing, Trump, Scoring"
-description: "Learn Euchre rules in simple steps: the 24-card deck, dealing, calling trump, bowers, following suit, going alone and scoring."
+title: "Euchre Rules: How to Play and Score"
+seo_title: "Euchre Rules for Beginners | Deal, Trump, Scoring"
+description: "Learn the rules of Euchre in plain words: the 24-card deck, calling trump, right and left bower, following suit, going alone and scoring."
 permalink: /euchre-rules/
 updated: 2026-12-31
+cards: true
 ---
 
-These are the rules used in our [free Euchre game](/). Many families and clubs play with small changes, and the most common ones are listed at the end.
+You can learn Euchre in about ten minutes. This page explains every rule that our [free Euchre game](/) uses, in the order you need them at the table.
 
-## The players and the deck
+**The short version:** four players, two teams, five cards each. One team picks a trump suit and must win at least three of the five tricks. The first team to 10 points wins.
 
-Euchre is for four players in two teams. Partners sit across from each other. The deck has 24 cards: 9, 10, jack, queen, king and ace of spades, hearts, clubs and diamonds.
+## Set up the table
 
-<figure class="shot"><img src="/assets/img/guide/euchre-deck-24-cards.webp" alt="The 24 cards in a Euchre deck: 9, 10, jack, queen, king and ace of each suit" width="1600" height="1178" loading="lazy"><figcaption>A Euchre deck has only 24 cards.</figcaption></figure>
+Partners sit across from each other. You need 24 cards: the 9, 10, jack, queen, king and ace of all four suits. To make a Euchre deck from a normal one, take out the jokers and everything from 2 to 8.
 
-## The goal
+<figure class="shot"><img src="/assets/img/guide/euchre-24-card-deck.webp" alt="All 24 cards of a Euchre deck spread in an arc on a green table" width="1200" height="650" loading="lazy"><figcaption>The whole deck: six cards in each of the four suits.</figcaption></figure>
 
-Be the first team to reach **10 points**. You score by winning tricks. Each hand has five tricks, and your team needs at least three.
+## Deal the cards
 
-## Dealing
+1. Choose any player to deal first.
+2. Give each player five cards. Many people deal them in groups of two and three.
+3. Put the last four cards in the middle and turn the top one face up. This is the **up-card**. The other three stay hidden for the whole hand.
 
-Each player gets five cards. One of the four remaining cards is turned face up. This is the **up-card**. The other three are not used in this hand. After each hand, the deal moves to the next player on the left.
+After every hand, the player on the dealer's left becomes the new dealer.
 
-## Calling trump: round one
+## Choose the trump suit
 
-The player left of the dealer decides first. Each player has two choices:
+### Round one: the up-card
 
-- **Pass**
-- **Order it up**, which makes the suit of the up-card trump
+The player on the dealer's left speaks first. You can **pass**, or you can **order it up**.
 
-When someone orders it up, the dealer takes the up-card and throws away one card face down. The hand then begins.
+When somebody orders it up, that suit is trump and the calling stops. The dealer adds the up-card to their hand and throws one card away, face down.
 
-## Calling trump: round two
+<figure class="shot"><img src="/assets/img/guide/euchre-order-up.webp" alt="Euchre online game asking if your partner should pick up the ace of hearts" width="1200" height="699" loading="lazy"><figcaption>Your partner is the dealer here. Ordering up the ace puts it in his hand.</figcaption></figure>
 
-If all four players pass, the up-card is turned face down. Each player can now name one of the **other three suits** as trump, or pass.
+### Round two: any other suit
 
-If everyone passes again, one of two things happens:
+If all four players pass, the dealer turns the up-card face down. Now each player can name one of the **three other suits**, or pass again.
 
-- With **stick the dealer** on, the dealer must name a suit.
-- With it off, the cards are dealt again by the next dealer.
+If everyone passes a second time, it depends on your table's rule:
 
-## The order of the cards
+- **Stick the dealer:** the dealer must choose a suit.
+- **No stick the dealer:** the cards are thrown in, and the next player deals.
 
-In the trump suit, the order from strongest to weakest is:
+## Know the card order
 
-1. Right bower (jack of trump)
-2. Left bower (the other jack of the same color)
-3. Ace
-4. King
-5. Queen
-6. 10
-7. 9
+In the trump suit, the jacks go to the top. This is the order when hearts is trump:
 
-<figure class="shot"><img src="/assets/img/guide/euchre-trump-order.webp" alt="Euchre trump order when hearts is trump: jack of hearts, jack of diamonds, ace, king, queen, 10 and 9 of hearts" width="1600" height="416" loading="lazy"><figcaption>Trump order when hearts is trump, from strongest to weakest.</figcaption></figure>
+{% include cards.html list="JH JD AH KH QH TH 9H" labels="Right|Left|3rd|4th|5th|6th|7th" alt="Hearts as trump, highest first: jack of hearts, jack of diamonds, ace, king, queen, 10 and 9 of hearts" %}
 
-In the other suits, the order is ace, king, queen, jack, 10, 9. The suit with the same color as trump has no jack, because that jack is the left bower.
+- The **right bower** is the jack of the trump suit.
+- The **left bower** is the other jack of the same color. For the whole hand, it is a trump card.
 
-## Playing the tricks
+The other suits follow the normal order: ace, king, queen, jack, 10, 9. Only the suit that lost its jack to trump is one card short.
 
-The player left of the dealer leads the first trick. If that player is sitting out, the next player leads. Everyone plays one card, going to the left.
+## Play the five tricks
 
-- You **must follow suit** if you can.
-- If you can't, you may play any card, including trump.
-- You never have to play trump if you can't follow suit.
-- The highest trump wins. With no trump in the trick, the highest card of the suit that was led wins.
+The player on the dealer's left leads the first card. The others follow, going to the left.
 
-The left bower follows **trump**, not the suit printed on it.
+- If you have the suit that was led, **you must play it**.
+- If you don't, you can play any card. You may use a trump card, but you don't have to.
+- The highest trump card wins the trick. If nobody played trump, the highest card of the suit that was led wins.
+- The winner of a trick leads the next one.
 
-<figure class="shot"><img src="/assets/img/guide/euchre-left-bower-follow-suit.webp" alt="Hearts is trump and diamonds is led, so the jack of diamonds cannot follow suit" width="1600" height="1163" loading="lazy"><figcaption>Hearts is trump. The jack of diamonds is a heart now, so it does not follow diamonds.</figcaption></figure>
+### The rule that catches beginners
 
-## Going alone
+The left bower follows trump, not the suit printed on it. In this picture, hearts is trump and June led a diamond. You can't answer with the jack of diamonds, because it is a heart now. You must play the 9 of diamonds.
 
-The player who calls trump can choose to play without a partner. The partner puts down their cards and sits out. Winning all five tricks alone is worth 4 points.
+<figure class="shot"><img src="/assets/img/guide/euchre-left-bower-follow-suit.webp" alt="Euchre game with hearts as trump where the jack of diamonds cannot follow diamonds" width="1200" height="699" loading="lazy"><figcaption>The cards you can't play are darker. Only the 9 of diamonds follows suit.</figcaption></figure>
 
-If the dealer is the one sitting out, nobody picks up the up-card.
+## Go alone for more points
 
-## Scoring
+The player who calls trump may play **without their partner**. The partner puts their cards down and sits out for that hand. If you win all five tricks alone, your team gets 4 points instead of 2.
 
-| Result | Points |
+Two details are easy to forget:
+
+- If the dealer is the partner who sits out, nobody picks up the up-card.
+- If the first player to lead is sitting out, the next player leads.
+
+## Count the score
+
+| Result of the hand | Points |
 |---|---|
-| Calling team wins 3 or 4 tricks | 1 |
-| Calling team wins all 5 tricks | 2 |
-| Going alone and winning 3 or 4 tricks | 1 |
-| Going alone and winning all 5 tricks | 4 |
-| Calling team wins fewer than 3 tricks | 2 for the other team |
+| Makers win 3 or 4 tricks | 1 for the makers |
+| Makers win all 5 tricks (a march) | 2 for the makers |
+| Lone player wins 3 or 4 tricks | 1 for the makers |
+| Lone player wins all 5 tricks | 4 for the makers |
+| Makers win fewer than 3 tricks (a euchre) | 2 for the defenders |
 
-## Common house rules
+The makers are the team that chose trump. The first team to reach **10 points** wins the game.
 
-These rules are popular in some places. Our game uses only the first one, and you can turn it off.
+## House rules you may meet
 
-- **Stick the dealer:** the dealer can't pass in round two.
-- **Defend alone:** an opponent can also play without a partner against a player who goes alone.
-- **Joker:** a joker, often called the Benny, is added as the highest trump.
-- **Farmer's hand:** a player with only 9s and 10s can swap some cards.
+Ask about these before you play with a new group. Our game has only the first one, and you can switch it off.
 
-Always agree on the rules before a game with friends.
+- **Stick the dealer.** The dealer can't pass in round two.
+- **Defending alone.** A defender may also play without a partner against a lone player.
+- **The Benny.** A joker is added as the highest trump card.
+- **Farmer's hand.** A player with only 9s and 10s may swap some cards.
 
-Ready to try it? [Play Euchre online](/) and press **Hint** if you get stuck.
+Now try it at the table. [Start a free game](/) and press **Hint** whenever you are not sure.

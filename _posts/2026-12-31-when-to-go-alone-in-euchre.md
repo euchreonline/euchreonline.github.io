@@ -1,8 +1,9 @@
 ---
 title: "When to Go Alone in Euchre: What 200,000 Deals Show"
 description: "Going alone in Euchre can win 4 points, but it often costs you. See which hands are worth it, with results from 200,000 test deals."
-image: "/assets/img/guide/cover-go-alone.jpg"
+image: "/assets/img/guide/euchre-lone-hand.jpg"
 image_alt: "A strong Euchre hand with both bowers and the ace of trump"
+cards: true
 date: 2026-12-31 12:00:00 +0500
 ---
 
@@ -37,7 +38,9 @@ Having both the right and left bower feels unbeatable. But the other cards in yo
 
 The reason is simple. After you play your trump, your weakest cards still have to win a trick. An off-suit ace can do that. A 10 usually can't.
 
-<figure class="shot"><img src="/assets/img/guide/euchre-loner-hand.webp" alt="A strong Euchre loner hand: both bowers, ace and king of trump, and an off-suit ace" width="1600" height="432" loading="lazy"><figcaption>A hand worth playing alone when hearts is trump.</figcaption></figure>
+{% include cards.html list="JS JC AS KS AH" labels="Right|Left|Trump|Trump|Off-suit" alt="A strong lone hand with spades as trump: both bowers, ace and king of spades, and the ace of hearts" %}
+
+With spades as trump, this hand has four trump cards and an off-suit ace. Play it alone.
 
 ## Three simple rules
 
@@ -54,4 +57,4 @@ The reason is simple. After you play your trump, your weakest cards still have t
 
 They come from games between our own computer players, not from real people. Strong human opponents may stop more loners. Use the table to compare hands, not to predict exact results.
 
-Try it yourself: [start a game](/), turn on **Go alone** before you call trump, and check your 4-point loners in Options.
+Try it yourself: [start a game](/), turn on **Go alone** before you call trump, and check your 4-point loners in Stats.

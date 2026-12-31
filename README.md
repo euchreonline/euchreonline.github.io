@@ -50,5 +50,9 @@ Update `privacy-policy.md` first. It currently says the site has no ads and no a
 | `_includes/game.html` | The game table |
 | `assets/js/euchre-engine.js` | Euchre rules and computer players |
 | `assets/js/euchre-ui.js` | Drawing, buttons and saving |
+| `assets/game/` | Card pictures, table, wood and player pictures |
+| `assets/css/game.css` | The look of the game table |
+| `assets/css/site.css` | The look of the website |
+| `assets/img/guide/` | Pictures used in the pages and articles |
 | `_posts` | Your articles |
 | `_config.yml` | Site name, address and email |

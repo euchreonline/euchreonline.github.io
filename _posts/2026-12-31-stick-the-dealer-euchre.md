@@ -1,8 +1,8 @@
 ---
 title: "Stick the Dealer in Euchre: How the Rule Works"
 description: "Stick the dealer means the dealer can't pass in the second round. Learn how it works, why people use it, and how to choose a suit."
-image: "/assets/img/guide/cover-stick-the-dealer.jpg"
-image_alt: "Euchre dealer choosing between three trump suits"
+image: "/assets/img/guide/euchre-dealer-button.jpg"
+image_alt: "Dealer button on a green card table next to a deck of cards"
 date: 2026-12-31 10:00:00 +0500
 ---
 
@@ -14,7 +14,7 @@ Stick the dealer is a popular house rule. If everyone passes twice, the dealer *
 2. The up-card is turned down. Each player can name another suit. The first three players pass again.
 3. Now it is the dealer's turn. The dealer can't pass and must name one of the three remaining suits.
 
-<figure class="shot"><img src="/assets/img/guide/euchre-stick-the-dealer.webp" alt="Stick the dealer in Euchre: the dealer must choose one of three trump suits" width="1600" height="1163" loading="lazy"><figcaption>There is no Pass button here. The dealer has to choose.</figcaption></figure>
+<figure class="shot"><img src="/assets/img/guide/euchre-stick-the-dealer.webp" alt="Euchre game where the dealer must choose one of three trump suits" width="1200" height="699" loading="lazy"><figcaption>There is no Pass button here. The dealer has to choose.</figcaption></figure>
 
 Without this rule, the cards are thrown in and the next player deals a new hand.
 

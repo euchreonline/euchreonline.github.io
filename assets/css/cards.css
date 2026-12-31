@@ -1,0 +1,9 @@
+/* One picture holds the whole deck: 6 cards across, 5 rows down */
+.card { --cw: 90px; display: inline-block; position: relative; flex: none; width: var(--cw); height: calc(var(--cw) * 1.4); padding: 0; border: 0; border-radius: calc(var(--cw) * .071); background: #fffefb var(--deck, url(../game/deck.webp)) 0 0 / 600% 500% no-repeat; box-shadow: 0 1px 1px rgba(0,0,0,.35), 0 5px 10px -3px rgba(0,0,0,.45); }
+.r9 { background-position-x: 0; } .rT { background-position-x: 20%; } .rJ { background-position-x: 40%; } .rQ { background-position-x: 60%; } .rK { background-position-x: 80%; } .rA { background-position-x: 100%; }
+.sS { background-position-y: 0; } .sH { background-position-y: 25%; } .sC { background-position-y: 50%; } .sD { background-position-y: 75%; }
+.card.back { background-position: 0 100%; }
+.card-row { display: flex; flex-wrap: wrap; gap: 14px 12px; justify-content: center; padding: 22px 16px; border-radius: 14px; background: radial-gradient(ellipse at 50% 20%, #1d6b4e, #0d3d2d 90%); }
+.card-row figure, .card-row span.item { margin: 0; text-align: center; color: #fff; font-weight: 600; font-size: .95rem; }
+.card-row .item .card { display: block; margin-bottom: 8px; }
+.card-row .card { --cw: clamp(58px, 9.6vw, 96px); }

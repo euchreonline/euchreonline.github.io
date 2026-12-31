@@ -2,130 +2,141 @@
 layout: default
 title: "Euchre Online"
 seo_title: "Euchre Online – Play Free, No Download"
-description: "Play Euchre online free against the computer. No download and no sign-up. Learn the rules, trump order, scoring and simple strategy."
+description: "Play Euchre online free against smart computer players. No download, no sign-up. Learn the rules, trump order, scoring and winning tips."
 game: true
+chart: true
 ---
 <main id="main">
-  <div class="container hero">
-    <h1>Play Euchre Online</h1>
-    <p class="lead">Free Euchre against the computer, with no download and no sign-up. You and Walt play as partners against Nora and June. The first team to 10 points wins.</p>
-    {% include game.html %}
-    <p class="game-links">Your game is saved in this browser, so you can come back to it later. You can also <a href="{{ '/game/' | relative_url }}">open the game on a full page</a>.</p>
-    <ul class="toc">
-      <li><a href="#how-to-play">How to play</a></li>
-      <li><a href="#trump-order">Trump order</a></li>
-      <li><a href="#scoring">Scoring</a></li>
-      <li><a href="#controls">Controls and options</a></li>
-      <li><a href="#tips">Tips</a></li>
-      <li><a href="#faq">Questions</a></li>
-    </ul>
-  </div>
-
-  <div class="container guide">
-    <section id="what-is-euchre">
-      <h2>What Is Euchre?</h2>
-      <p>Euchre is a fast card game for four players in two teams. Partners sit across from each other. Each hand has only five tricks, and your team wants to win at least three of them.</p>
-      <p>One suit is <strong>trump</strong> in each hand, and trump cards beat all other cards. Choosing the trump suit is the most important decision in the game. If your team chooses it and then wins fewer than three tricks, you are <strong>euchred</strong> and the other team scores.</p>
-      <figure class="shot"><img src="/assets/img/guide/euchre-online-table.webp" alt="Euchre online table with four players, a trick in the middle and hearts as trump" width="1600" height="1163" loading="lazy"><figcaption>Your cards are at the bottom. Walt, your partner, sits across from you.</figcaption></figure>
-    </section>
-
-    <section id="how-to-play">
-      <h2>How to Play Euchre</h2>
-      <ol>
-        <li><strong>The deal.</strong> The deck has 24 cards: 9, 10, jack, queen, king and ace of each suit. Each player gets five. One more card, the <strong>up-card</strong>, is turned face up.</li>
-        <li><strong>First round of calling.</strong> Starting left of the dealer, each player can pass or <strong>order up</strong> the up-card. If someone orders it up, its suit becomes trump. The dealer takes the card and throws one away.</li>
-        <li><strong>Second round of calling.</strong> If everyone passes, the up-card is turned down. Each player can now name one of the other three suits or pass.</li>
-        <li><strong>Playing the tricks.</strong> The player left of the dealer leads. You must follow the suit that was led if you can. If you can't, play any card.</li>
-        <li><strong>Winning a trick.</strong> The highest trump wins. If nobody played trump, the highest card of the suit that was led wins. The winner leads the next trick.</li>
-      </ol>
-      <figure class="shot"><img src="/assets/img/guide/euchre-order-up.webp" alt="Euchre online game asking if the dealer should pick up the up-card" width="1600" height="1163" loading="lazy"><figcaption>The up-card is on the table. You can pass, order it up, or go alone.</figcaption></figure>
-      <p>Want every detail? Read the full <a href="{{ '/euchre-rules/' | relative_url }}">Euchre rules</a>.</p>
-    </section>
-
-    <section id="trump-order">
-      <h2>Euchre Trump Order and Bowers</h2>
-      <p>The jacks make Euchre special. In the trump suit, the jack is the strongest card, not the ace.</p>
-      <ul>
-        <li><strong>Right bower:</strong> the jack of the trump suit. It is the best card in the hand.</li>
-        <li><strong>Left bower:</strong> the other jack of the same color. It is the second best card, and it counts as a <em>trump card</em>, not as its own suit.</li>
-      </ul>
-      <figure class="shot"><img src="/assets/img/guide/euchre-trump-order.webp" alt="Euchre trump order when hearts is trump: jack of hearts, jack of diamonds, ace, king, queen, 10 and 9 of hearts" width="1600" height="416" loading="lazy"><figcaption>Trump order when hearts is trump, from strongest to weakest.</figcaption></figure>
-      <p>In our game, the bowers in your hand get a small yellow label, so you can't miss them. See more examples in our <a href="{{ '/blog/euchre-trump-order/' | relative_url }}">trump order guide</a>.</p>
-    </section>
-
-    <section id="scoring">
-      <h2>Euchre Scoring</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>What happened</th><th>Who scores</th><th>Points</th></tr></thead>
-          <tbody>
-            <tr><td>The team that called trump wins 3 or 4 tricks</td><td>Calling team</td><td>1</td></tr>
-            <tr><td>The team that called trump wins all 5 tricks</td><td>Calling team</td><td>2</td></tr>
-            <tr><td>A player goes alone and wins 3 or 4 tricks</td><td>Calling team</td><td>1</td></tr>
-            <tr><td>A player goes alone and wins all 5 tricks</td><td>Calling team</td><td>4</td></tr>
-            <tr><td>The calling team wins 2 tricks or fewer (a euchre)</td><td>Other team</td><td>2</td></tr>
-          </tbody>
-        </table>
+  <section class="play">
+    <div class="wide">
+      <div class="play-head">
+        <h1>Play Euchre Online</h1>
+        <p>Free against the computer. No download, no sign-up.</p>
       </div>
-      <p>The first team to reach 10 points wins the game.</p>
-    </section>
+      {% include game.html %}
+    </div>
+  </section>
 
-    <section id="controls">
-      <h2>Controls and Options</h2>
-      <p>Click or tap a card to play it. Cards you can't play right now turn darker. On a keyboard, press <strong>Tab</strong> to move between cards and buttons, and <strong>Enter</strong> to choose.</p>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Button or option</th><th>What it does</th></tr></thead>
-          <tbody>
-            <tr><td>Hint</td><td>Shows the card or call the computer would choose for you.</td></tr>
-            <tr><td>Go alone</td><td>Turn it on before you call trump to play without your partner.</td></tr>
-            <tr><td>Stick the dealer</td><td>When it is on, the dealer must name trump if everyone passes twice. When it is off, the cards are dealt again.</td></tr>
-            <tr><td>Opponents</td><td>Easy opponents make more mistakes. Normal opponents play as well as your partner.</td></tr>
-            <tr><td>Speed</td><td>Slow, normal or fast.</td></tr>
-            <tr><td>Four-color cards</td><td>Gives each suit its own color, which makes the left bower easier to notice.</td></tr>
-          </tbody>
-        </table>
+  <section class="block" id="what-is-euchre">
+    <div class="wide split">
+      <div>
+        <h2>What is Euchre?</h2>
+        <p>Euchre (say "YOO-ker") is a four-player card game for two teams. You sit across from your partner, get five cards, and try to win at least three of the five tricks.</p>
+        <p>In every hand, one suit becomes <strong>trump</strong> and beats the other three. One team chooses it. If that team then wins fewer than three tricks, it is <strong>euchred</strong>, and the other team gets the points.</p>
+        <p>That is why the game is so much fun: a hand takes a minute or two, but every hand starts with a real decision. Do you trust your cards, or do you pass?</p>
+        <p><a class="btn" href="{{ '/euchre-rules/' | relative_url }}">Read the full rules</a></p>
       </div>
-    </section>
+      <figure class="shot"><img src="/assets/img/guide/euchre-trick.webp" alt="Four cards played to a Euchre trick: king, 9 and ace of clubs, and a 9 of hearts" width="1200" height="717" loading="lazy"><figcaption>Clubs was led. If hearts is trump, the little 9 of hearts wins this trick.</figcaption></figure>
+    </div>
+  </section>
 
-    <section id="tips">
-      <h2>Euchre Tips for Beginners</h2>
-      <ol>
-        <li><strong>Look at who gets the up-card.</strong> It goes to the dealer. Ordering it up helps your team when you or your partner deals, and helps the other team when they deal.</li>
-        <li><strong>Call when you are the dealer with three trump cards.</strong> In our test of 200,000 deals, the dealer's team succeeded about 89% of the time with three trump cards after the pick-up.</li>
-        <li><strong>Lead trump when your team called it.</strong> It pulls trump cards out of the other team's hands, so your aces are safer.</li>
-        <li><strong>Don't beat your partner.</strong> If Walt is already winning the trick, play a low card and save your good ones.</li>
-        <li><strong>Lead an off-suit ace early when the other team called trump.</strong> The longer you wait, the bigger the chance that someone can trump it.</li>
-        <li><strong>Go alone only with a really strong hand.</strong> Our guide shows <a href="{{ '/blog/when-to-go-alone-in-euchre/' | relative_url }}">when going alone is worth it</a>.</li>
+  <section class="block tint" id="how-to-play">
+    <div class="wide">
+      <h2>How to play Euchre in six steps</h2>
+      <ol class="steps">
+        <li><h3>Get your cards</h3><p>Everyone gets five cards from a 24-card deck. One extra card, the up-card, is turned face up.</p></li>
+        <li><h3>Order it up or pass</h3><p>Going around the table, each player can make the up-card's suit trump. If someone does, the dealer takes that card and throws one away.</p></li>
+        <li><h3>Name another suit</h3><p>If all four players pass, the up-card is turned down. Now each player may name one of the other three suits.</p></li>
+        <li><h3>Lead the first trick</h3><p>The player on the dealer's left starts. Everyone must follow the suit that was led if they can.</p></li>
+        <li><h3>Win tricks</h3><p>The highest trump wins. If there is no trump, the highest card of the suit that was led wins. The winner leads next.</p></li>
+        <li><h3>Count the points</h3><p>After five tricks, one team scores and the deal moves to the left. The first team to 10 points wins.</p></li>
       </ol>
-    </section>
+    </div>
+  </section>
 
-    <section id="faq" class="faq">
-      <h2>Questions About Euchre Online</h2>
-      <h3>Is this Euchre game free?</h3>
-      <p>Yes. You can play as many games as you want. You don't need to download anything or make an account.</p>
-      <h3>Can I play against the computer?</h3>
-      <p>Yes. Your partner and both opponents are played by the computer. This game doesn't have online multiplayer.</p>
-      <h3>Does it work on a phone?</h3>
-      <p>Yes. Open this page in your phone's browser and tap the cards to play.</p>
-      <h3>How many cards are in a Euchre deck?</h3>
-      <p>There are 24: the 9, 10, jack, queen, king and ace of each suit. Some versions add a joker or lower cards, but this game does not.</p>
-      <h3>What does it mean to be euchred?</h3>
-      <p>Your team called trump but won fewer than three tricks. The other team gets 2 points.</p>
-      <h3>Why can't I play my jack when its suit is led?</h3>
-      <p>It is probably the left bower. The jack with the same color as trump counts as a trump card, so it doesn't follow its printed suit.</p>
-      <h3>What is stick the dealer?</h3>
-      <p>It is a rule that makes the dealer choose trump when everyone has passed twice. You can turn it on or off in Options. Read more about <a href="{{ '/blog/stick-the-dealer-euchre/' | relative_url }}">stick the dealer</a>.</p>
-      <h3>How long does a game take?</h3>
-      <p>Our computer players needed about 12 hands to reach 10 points on average. You can change the speed in Options to make a game shorter or longer.</p>
-    </section>
+  <section class="block" id="trump-order">
+    <div class="wide">
+      <h2>Which card is highest? Pick a trump suit</h2>
+      <p class="lead">Two jacks sit at the top. The jack of trump is the <strong>right bower</strong>. The other jack of the same color is the <strong>left bower</strong>, and it counts as a trump card, not as its own suit.</p>
+      <div class="chart" id="trumpChart">
+        <div data-suit="Spades"><h3>When spades is trump</h3>{% include cards.html list="JS JC AS KS QS TS 9S" labels="Right|Left|3rd|4th|5th|6th|7th" alt="Spades as trump, highest first: jack of spades, jack of clubs, ace, king, queen, 10 and 9 of spades" %}</div>
+        <div data-suit="Hearts"><h3>When hearts is trump</h3>{% include cards.html list="JH JD AH KH QH TH 9H" labels="Right|Left|3rd|4th|5th|6th|7th" alt="Hearts as trump, highest first: jack of hearts, jack of diamonds, ace, king, queen, 10 and 9 of hearts" %}</div>
+        <div data-suit="Clubs"><h3>When clubs is trump</h3>{% include cards.html list="JC JS AC KC QC TC 9C" labels="Right|Left|3rd|4th|5th|6th|7th" alt="Clubs as trump, highest first: jack of clubs, jack of spades, ace, king, queen, 10 and 9 of clubs" %}</div>
+        <div data-suit="Diamonds"><h3>When diamonds is trump</h3>{% include cards.html list="JD JH AD KD QD TD 9D" labels="Right|Left|3rd|4th|5th|6th|7th" alt="Diamonds as trump, highest first: jack of diamonds, jack of hearts, ace, king, queen, 10 and 9 of diamonds" %}</div>
+      </div>
+      <p style="margin-top:1.2rem">The other suits go ace, king, queen, jack, 10, 9. In the game above, the bowers in your hand carry a gold label. For common mistakes, see our <a href="{{ '/blog/euchre-trump-order/' | relative_url }}">trump order guide</a>.</p>
+    </div>
+  </section>
 
-    {% if site.posts.size > 0 %}
-    <section id="latest">
-      <h2>Euchre Guides</h2>
+  <section class="block tint" id="scoring">
+    <div class="wide split flip">
+      <figure class="shot"><img src="/assets/img/guide/euchre-lone-hand.webp" alt="Euchre hand with both black jacks, the ace and king of spades and the ace of hearts" width="1200" height="717" loading="lazy"><figcaption>With spades as trump, this hand is strong enough to play alone.</figcaption></figure>
+      <div>
+        <h2>How scoring works</h2>
+        <p>The team that chose trump is called the <strong>makers</strong>. The other team is the <strong>defenders</strong>.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Result of the hand</th><th>Scored by</th><th class="num">Points</th></tr></thead>
+          <tbody>
+            <tr><td>Makers win 3 or 4 tricks</td><td>Makers</td><td class="num">1</td></tr>
+            <tr><td>Makers win all 5 tricks</td><td>Makers</td><td class="num">2</td></tr>
+            <tr><td>Maker plays alone and wins 3 or 4</td><td>Makers</td><td class="num">1</td></tr>
+            <tr><td>Maker plays alone and wins all 5</td><td>Makers</td><td class="num">4</td></tr>
+            <tr><td>Makers win 2 tricks or fewer</td><td>Defenders</td><td class="num">2</td></tr>
+          </tbody>
+        </table></div>
+        <p>Playing alone means your partner sits out. It is a big reward for a big risk, so check <a href="{{ '/blog/when-to-go-alone-in-euchre/' | relative_url }}">which hands are worth it</a> first.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tips">
+    <div class="wide split">
+      <div>
+        <h2>Tips that win more hands</h2>
+        <h3>Ask who gets the up-card</h3>
+        <p>It always goes to the dealer. That is great when your team deals, and a gift to the other team when they do.</p>
+        <h3>With three trump cards, the dealer should pick up</h3>
+        <p>We dealt 200,000 test hands to our computer players. After the pick-up, dealers with three trump cards won about 89% of those hands.</p>
+        <h3>Lead trump if your team called it</h3>
+        <p>It pulls trump out of the defenders' hands. Your aces in the other suits are much safer after that.</p>
+        <h3>Let your partner win</h3>
+        <p>If Walt is already winning the trick, throw your lowest card and keep the good ones.</p>
+        <p style="margin-top:1.3rem"><a href="{{ '/blog/when-to-call-trump-in-euchre/' | relative_url }}">See all the numbers on calling trump</a></p>
+      </div>
+      <figure class="shot"><img src="/assets/img/guide/euchre-up-card.webp" alt="Euchre table with four hands of cards and the 10 of diamonds turned up" width="1200" height="717" loading="lazy"><figcaption>The 10 of diamonds is the up-card. With three diamonds in your hand, would you order it up?</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="block tint" id="options">
+    <div class="wide">
+      <h2>Set up the table your way</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Setting</th><th>What it changes</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Hint</strong></td><td>Lights up the card or the call that the computer would choose.</td></tr>
+          <tr><td><strong>Last trick</strong></td><td>Shows the last four cards again, in case you missed one.</td></tr>
+          <tr><td><strong>Stick the dealer</strong></td><td>On: the dealer must name trump if everyone passes twice. Off: the cards are dealt again.</td></tr>
+          <tr><td><strong>Opponents</strong></td><td>Easy opponents make more mistakes. Normal opponents play as well as your partner.</td></tr>
+          <tr><td><strong>Speed, sound and table color</strong></td><td>Play slow, normal or fast, on a green, blue or burgundy table.</td></tr>
+          <tr><td><strong>Four-color cards</strong></td><td>Clubs turn green and diamonds turn blue, so suits are easier to tell apart.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Your game and statistics are saved in this browser, so you can close the page and continue later.</p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wide">
+      <h2>Euchre questions and answers</h2>
+      <div class="faq">
+        <div><h3>Is this Euchre game really free?</h3><p>Yes. You can play as many games as you like. There is nothing to download and no account to make.</p></div>
+        <div><h3>Do I play against real people?</h3><p>No. Your partner and both opponents are computer players, so you never wait for anyone and you can stop at any time.</p></div>
+        <div><h3>Can I play Euchre on my phone?</h3><p>Yes. Open this page in your phone's browser and tap your cards. The <a href="{{ '/game/' | relative_url }}">full-page game</a> gives you the biggest table.</p></div>
+        <div><h3>How many cards are in a Euchre deck?</h3><p>There are 24: the 9, 10, jack, queen, king and ace of each suit. You can make one from a normal deck by taking out everything from 2 to 8.</p></div>
+        <div><h3>What does "euchred" mean?</h3><p>Your team chose trump but won only two tricks or fewer. The other team scores 2 points.</p></div>
+        <div><h3>Why can't I play my jack on its own suit?</h3><p>It is probably the left bower. The jack with the same color as trump belongs to the trump suit for the whole hand.</p></div>
+        <div><h3>What is stick the dealer?</h3><p>A rule that stops the dealer from passing in the second round. Read <a href="{{ '/blog/stick-the-dealer-euchre/' | relative_url }}">how to handle a forced call</a>.</p></div>
+        <div><h3>How long is a game?</h3><p>Our computer players needed about 12 hands on average to reach 10 points. Choose the fast speed in Options for a quicker game.</p></div>
+      </div>
+    </div>
+  </section>
+
+  {% if site.posts.size > 0 %}
+  <section class="block tint" id="latest">
+    <div class="wide">
+      <div class="row-head"><h2>Get better at Euchre</h2><a href="{{ '/blog/' | relative_url }}">All articles</a></div>
       <div class="post-list">{% for post in site.posts limit: 3 %}{% include post-card.html %}{% endfor %}</div>
-      <p><a href="{{ '/blog/' | relative_url }}">See all articles</a></p>
-    </section>
-    {% endif %}
-  </div>
+    </div>
+  </section>
+  {% endif %}
 </main>

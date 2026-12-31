@@ -10,12 +10,12 @@
   {%- elsif page.excerpt -%}{%- assign meta_desc = page.excerpt | strip_html | strip_newlines | truncate: 155 -%}
   {%- else -%}{%- assign meta_desc = site.description -%}{%- endif -%}
   {%- if page.image and page.image != "" -%}{%- assign meta_img = page.image | absolute_url -%}
-  {%- else -%}{%- assign meta_img = "/assets/img/share.png" | absolute_url -%}{%- endif -%}
+  {%- else -%}{%- assign meta_img = "/assets/img/share.jpg" | absolute_url -%}{%- endif -%}
   {%- assign meta_url = page.url | replace: "index.html", "" | absolute_url %}
   <title>{{ meta_title | escape }}</title>
   <meta name="description" content="{{ meta_desc | escape }}">
   {% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ meta_url }}">{% endif %}
-  <meta name="theme-color" content="#17483c">
+  <meta name="theme-color" content="#0e4634">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:url" content="{{ meta_url }}">
@@ -25,8 +25,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }} Blog" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/fonts/besley.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/figtree.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
-  {% if page.game %}<link rel="stylesheet" href="{{ '/assets/css/game.css' | relative_url }}">{% endif %}
+  {% if page.game or page.cards %}<link rel="stylesheet" href="{{ '/assets/css/cards.css' | relative_url }}">{% endif %}
+  {% if page.game %}<link rel="stylesheet" href="{{ '/assets/css/game.css' | relative_url }}">
+  <link rel="preload" href="{{ '/assets/game/deck.webp' | relative_url }}" as="image" type="image/webp">{% endif %}
   {% if page.url == "/" or page.url == "/index.html" %}
   <script type="application/ld+json">
   [{
@@ -69,43 +73,37 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}">
-<svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><rect x="3" y="3" width="14" height="20" rx="2" fill="#17483c" transform="rotate(-12 10 13)"/><rect x="12" y="3" width="14" height="20" rx="2" fill="#fff" stroke="#17483c" stroke-width="1.500" transform="rotate(8 19 13)"/><path d="M19 18c-3-2.600-4.600-4.400-4.600-6.500a2.500 2.500 0 0 1 4.600-1.300 2.500 2.500 0 0 1 4.600 1.300c0 2.100-1.600 3.900-4.600 6.500z" fill="#b3231f"/></svg>
-        {{ site.title }}
-      </a>
+    <div class="wide header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}"><svg width="30" height="26" viewBox="0 0 30 26" aria-hidden="true"><rect x="3" y="3" width="14" height="20" rx="2" fill="#0e4634" transform="rotate(-12 10 13)"/><rect x="12" y="3" width="14" height="20" rx="2" fill="#fff" stroke="#0e4634" stroke-width="1.500" transform="rotate(8 19 13)"/><path d="M19 18c-3-2.600-4.600-4.400-4.600-6.500a2.500 2.500 0 0 1 4.600-1.300 2.500 2.500 0 0 1 4.600 1.300c0 2.100-1.600 3.900-4.600 6.500z" fill="#b3231f"/></svg>{{ site.title }}</a>
       <nav aria-label="Main">
         <ul class="nav-links">
           <li><a href="{{ '/' | relative_url }}"{% if page.url == "/" or page.url == "/index.html" %} aria-current="page"{% endif %}>Play</a></li>
           <li><a href="{{ '/euchre-rules/' | relative_url }}"{% if page.url == "/euchre-rules/" %} aria-current="page"{% endif %}>Rules</a></li>
-          <li><a href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog/" %} aria-current="page"{% endif %}>Blog</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}"{% if page.url contains "/blog/" %} aria-current="page"{% endif %}>Articles</a></li>
           {% for p in site.new_pages %}{% if p.show_in_menu %}<li><a href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.menu_name | default: p.title }}</a></li>{% endif %}{% endfor %}
           <li><a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a></li>
           <li><a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a></li>
         </ul>
       </nav>
+      <a class="btn btn-primary" href="{{ '/' | relative_url }}">Play free</a>
     </div>
   </header>
 
   {{ content }}
 
   <footer class="site-footer">
-    <div class="container">
-      <ul class="footer-links">
-        <li><a href="{{ '/' | relative_url }}">Play</a></li>
-        <li><a href="{{ '/euchre-rules/' | relative_url }}">Euchre Rules</a></li>
-        <li><a href="{{ '/blog/' | relative_url }}">Blog</a></li>
-        {% for p in site.new_pages %}<li><a href="{{ p.url | relative_url }}">{{ p.menu_name | default: p.title }}</a></li>{% endfor %}
-        <li><a href="{{ '/about/' | relative_url }}">About Us</a></li>
-        <li><a href="{{ '/contact/' | relative_url }}">Contact Us</a></li>
-        <li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy Policy</a></li>
-        <li><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
-        <li><a href="{{ '/disclaimer/' | relative_url }}">Disclaimer</a></li>
-      </ul>
-      <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. Free Euchre in your browser.</p>
+    <div class="wide">
+      <div class="foot">
+        <div><a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a><p>A free Euchre table in your browser, with clear rules and honest strategy guides.</p></div>
+        <div><h2>Play and learn</h2><ul><li><a href="{{ '/' | relative_url }}">Play Euchre</a></li><li><a href="{{ '/game/' | relative_url }}">Full-page game</a></li><li><a href="{{ '/euchre-rules/' | relative_url }}">Euchre rules</a></li><li><a href="{{ '/blog/' | relative_url }}">Articles</a></li><li><a href="{{ '/#faq' | relative_url }}">Questions</a></li></ul></div>
+        <div><h2>This site</h2><ul>{% for p in site.new_pages %}<li><a href="{{ p.url | relative_url }}">{{ p.menu_name | default: p.title }}</a></li>{% endfor %}<li><a href="{{ '/about/' | relative_url }}">About us</a></li><li><a href="{{ '/contact/' | relative_url }}">Contact us</a></li><li><a href="{{ '/accessibility/' | relative_url }}">Accessibility</a></li></ul></div>
+        <div><h2>Policies</h2><ul><li><a href="{{ '/privacy-policy/' | relative_url }}">Privacy policy</a></li><li><a href="{{ '/cookie-policy/' | relative_url }}">Cookie policy</a></li><li><a href="{{ '/terms/' | relative_url }}">Terms of use</a></li><li><a href="{{ '/disclaimer/' | relative_url }}">Disclaimer</a></li></ul></div>
+      </div>
+      <small>&copy; {{ site.time | date: "%Y" }} {{ site.title }}. Free to play, for entertainment only.</small>
     </div>
   </footer>
   {% if page.layout == "post" %}<script src="{{ '/assets/js/share.js' | relative_url }}" defer></script>{% endif %}
+  {% if page.chart %}<script src="{{ '/assets/js/trump-chart.js' | relative_url }}" defer></script>{% endif %}
   {% if page.game %}<script src="{{ '/assets/js/euchre-engine.js' | relative_url }}" defer></script>
   <script src="{{ '/assets/js/euchre-ui.js' | relative_url }}" defer></script>{% endif %}
 </body>

@@ -1,8 +1,8 @@
 ---
 title: "When to Call Trump in Euchre (With Real Numbers)"
 description: "Should you order it up or pass? See how often the dealer succeeds with 1, 2, 3 or 4 trump cards, and how your seat changes the choice."
-image: "/assets/img/guide/cover-call-trump.jpg"
-image_alt: "Euchre table with an up-card waiting to be ordered up"
+image: "/assets/img/guide/euchre-up-card.jpg"
+image_alt: "Euchre table with four hands and the 10 of diamonds as the up-card"
 date: 2026-12-31 11:00:00 +0500
 ---
 
@@ -16,7 +16,7 @@ The up-card always goes to the **dealer**.
 - **Your partner is the dealer:** your team gets it, so you can call with a little less.
 - **An opponent is the dealer:** you give them a trump card, so you need a stronger hand.
 
-<figure class="shot"><img src="/assets/img/guide/euchre-order-up.webp" alt="Euchre online game asking if the dealer should pick up the up-card" width="1600" height="1163" loading="lazy"><figcaption>The up-card is on the table. You can pass, order it up, or go alone.</figcaption></figure>
+<figure class="shot"><img src="/assets/img/guide/euchre-order-up.webp" alt="Euchre online game asking if your partner should pick up the ace of hearts" width="1200" height="699" loading="lazy"><figcaption>Your partner is the dealer here. Ordering up the ace puts it in his hand.</figcaption></figure>
 
 ## How many trump cards do you need?
 

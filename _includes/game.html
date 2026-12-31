@@ -1,46 +1,50 @@
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="s-S" viewBox="0 0 32 32"><path d="M16 2C12 9 3 13 3 20a6.5 6.5 0 0 0 11 4.6C13.700 27 12.500 28.800 10.500 30h11c-2-1.200-3.200-3-3.500-5.400A6.500 6.500 0 0 0 29 20C29 13 20 9 16 2z"/></symbol>
-  <symbol id="s-H" viewBox="0 0 32 32"><path d="M16 29C10 23.500 3 18 3 11a7 7 0 0 1 13-3.600A7 7 0 0 1 29 11c0 7-7 12.500-13 18z"/></symbol>
-  <symbol id="s-C" viewBox="0 0 32 32"><path d="M16 2.500a6.500 6.500 0 0 0-5.300 10.300A6.500 6.500 0 1 0 14.300 23.300C14 26.500 12.700 28.700 10.500 30h11c-2.200-1.300-3.500-3.500-3.800-6.700a6.500 6.500 0 1 0 3.600-10.500A6.500 6.500 0 0 0 16 2.500z"/></symbol>
-  <symbol id="s-D" viewBox="0 0 32 32"><path d="M16 2l11 14-11 14L5 16z"/></symbol>
-  <symbol id="s-crown" viewBox="0 0 32 20"><path d="M2 4l7 6 7-9 7 9 7-6-3 15H5z"/></symbol>
-</svg>
-<div class="eu" id="euchre" aria-label="Euchre game">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="s-S" viewBox="0 0 32 32"><path d="M16 1.500C12 8.500 3 13 3 20a6.500 6.500 0 0 0 11 4.700C13.700 27.200 12.600 29 10.500 30.500h11c-2.100-1.500-3.200-3.300-3.500-5.800A6.500 6.500 0 0 0 29 20C29 13 20 8.500 16 1.500z"/></symbol><symbol id="s-H" viewBox="0 0 32 32"><path d="M16 29.500C10 23.500 2.500 18 2.500 10.800A7.200 7.200 0 0 1 16 7.300a7.200 7.200 0 0 1 13.500 3.500C29.500 18 22 23.500 16 29.500z"/></symbol><symbol id="s-C" viewBox="0 0 32 32"><path d="M16 2a6.700 6.700 0 0 0-5.400 10.700A6.700 6.700 0 1 0 14.400 23.400C14.100 26.700 12.800 29 10.500 30.500h11c-2.300-1.500-3.600-3.800-3.900-7.100a6.700 6.700 0 1 0 3.800-10.700A6.700 6.700 0 0 0 16 2z"/></symbol><symbol id="s-D" viewBox="0 0 32 32"><path d="M16 1.500C19 7 22.500 11.800 27 16c-4.500 4.200-8 9-11 14.500C13 25 9.500 20.200 5 16c4.500-4.200 8-9 11-14.500z"/></symbol></svg>
+<div class="eu{% if include.solo %} solo{% endif %}" id="euchre" role="group" aria-label="Euchre game">
   <div class="eu-bar">
-    <div class="eu-score">
-      <span class="team us">You &amp; Walt <strong id="euUs">0</strong></span>
-      <span class="team them">Nora &amp; June <strong id="euThem">0</strong></span>
+    <div class="eu-score" aria-label="Score, first to 10 points">
+      <span class="team us"><span class="long">You &amp; Walt</span><span class="short">Us</span><strong id="euUs">0</strong></span>
+      <span class="team them"><strong id="euThem">0</strong><span class="long">Nora &amp; June</span><span class="short">Them</span></span>
     </div>
-    <div class="eu-info" id="euInfo"></div>
     <div class="eu-tools">
-      <button type="button" id="euHint">Hint</button>
-      <button type="button" id="euOptions">Options</button>
-      <button type="button" id="euFull">Fullscreen</button>
-      <button type="button" id="euNew">New game</button>
+      <button type="button" id="euHint" class="" title="Hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.500 10.900c.6.500 1 1.200 1 2V16h5v-.1c0-.8.4-1.500 1-2A6 6 0 0 0 12 3z"/></svg><span>Hint</span></button>
+      <button type="button" id="euLast" class="" title="Last trick"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.500 13 5l3 11-9 2.500zM13 5l5.500 1.500-2.500 9.500"/></svg><span>Last trick</span></button>
+      <button type="button" id="euStatsBtn" class="" title="Stats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg><span>Stats</span></button>
+      <button type="button" id="euOptions" class="" title="Options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.500v5M9 14.500v5"/></svg><span>Options</span></button>
+      <button type="button" id="euFull" class="icon" title="Fullscreen" aria-label="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button type="button" id="euNew" class="main" title="New game"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.500-5.800M20 3v4.500h-4.500"/></svg><span>New game</span></button>
     </div>
   </div>
-  <div class="eu-table" id="euTable">
-    <div class="seat north" id="seat2"></div>
-    <div class="seat west" id="seat1"></div>
-    <div class="felt" id="euFelt"></div>
-    <div class="seat east" id="seat3"></div>
-    <div class="eu-ask">
-      <p id="euPrompt" role="status" aria-live="polite">Loading the game…</p>
-      <div class="eu-actions" id="euActions"></div>
+  <div class="eu-rail">
+    <div class="eu-table" id="euTable">
+      <div class="corner left" id="euTrump"></div>
+      <div class="corner right" id="euTricks"></div>
+      <div class="seat north" id="seat2"></div>
+      <div class="seat west" id="seat1"></div>
+      <div class="seat east" id="seat3"></div>
+      <div class="seat south" id="seat0"></div>
+      <div class="felt" id="euFelt"></div>
+      <div class="eu-ask" id="euAsk">
+        <p id="euPrompt" role="status" aria-live="polite">Shuffling the cards…</p>
+        <div class="eu-actions" id="euActions"></div>
+      </div>
+      <div class="eu-hand" id="euHand" role="group" aria-label="Your cards"></div>
     </div>
-    <div class="seat south" id="seat0"></div>
-    <div class="eu-hand" id="euHand" aria-label="Your cards"></div>
   </div>
+  <p class="eu-keys">Keyboard: <kbd>1</kbd>–<kbd>5</kbd> play a card, <kbd>O</kbd> order up, <kbd>P</kbd> pass, <kbd>A</kbd> go alone, <kbd>H</kbd> hint, <kbd>M</kbd> sound</p>
   <dialog class="eu-dialog" id="euDialog" aria-labelledby="euDialogTitle">
     <h2 id="euDialogTitle">Options</h2>
-    <label class="row"><span>Stick the dealer<small>The dealer must name trump if everyone passes twice. Starts with the next hand.</small></span><input type="checkbox" id="optStick"></label>
+    <label class="row"><span>Stick the dealer<small>The dealer must name trump if everyone passes twice. Starts with the next hand.</small></span><input type="checkbox" class="switch" id="optStick"></label>
     <label class="row"><span>Opponents</span><select id="optLevel"><option value="easy">Easy</option><option value="normal">Normal</option></select></label>
     <label class="row"><span>Speed</span><select id="optSpeed"><option value="slow">Slow</option><option value="normal">Normal</option><option value="fast">Fast</option></select></label>
-    <label class="row"><span>Four-color cards<small>Clubs turn green and diamonds turn blue.</small></span><input type="checkbox" id="optColors"></label>
-    <label class="row"><span>Sound</span><input type="checkbox" id="optSound"></label>
-    <h3>Your statistics</h3>
-    <dl id="euStats"></dl>
-    <div class="dialog-foot"><button type="button" id="euReset">Clear statistics</button><button type="button" class="primary" id="euClose">Done</button></div>
+    <label class="row"><span>Table color</span><select id="optFelt"><option value="green">Green</option><option value="blue">Blue</option><option value="red">Burgundy</option></select></label>
+    <label class="row"><span>Four-color cards<small>Clubs turn green and diamonds turn blue.</small></span><input type="checkbox" class="switch" id="optColors"></label>
+    <label class="row"><span>Sound</span><input type="checkbox" class="switch" id="optSound"></label>
+    <div class="dialog-foot"><button type="button" class="primary" data-close>Done</button></div>
+  </dialog>
+  <dialog class="eu-dialog" id="euInfo" aria-labelledby="euInfoTitle">
+    <h2 id="euInfoTitle"></h2>
+    <div id="euInfoBody"></div>
+    <div class="dialog-foot"><button type="button" id="euReset">Clear statistics</button><button type="button" class="primary" data-close>Done</button></div>
   </dialog>
   <noscript><p>Please turn on JavaScript in your browser to play Euchre.</p></noscript>
 </div>

@@ -20,7 +20,7 @@ The game saves these things in your browser's local storage:
 - Your options, such as speed and sound
 - Your statistics, such as games won
 
-They stay on your device and are not sent to us. You can clear your statistics in the game's Options. To delete everything, clear the site data for this website in your browser settings.
+They stay on your device and are not sent to us. You can clear your statistics in the game under Stats. To delete everything, clear the site data for this website in your browser settings.
 
 ## Hosting
 
